@@ -1,0 +1,18 @@
+class student:
+    college_name="KSRCT"
+    district="Namakkal"
+    pincode="637 215"
+    def __init__(self):
+        self.adno=input("adno")
+        self.name=input("name")
+list=[]
+list.append(student())
+list.append(student())
+list.append(student())
+for k in list:
+    print("Adno",k.adno)
+    print("Name",k.name)
+    print("College Name",k.college_name)
+    print("District",k.district)
+    print("Pincode",k.pincode)
+

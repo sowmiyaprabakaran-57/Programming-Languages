@@ -1,0 +1,17 @@
+class student:
+    college="ksrct"
+    def access(self):
+        self.adno=int(input("adno"))
+        self.name=input("name")
+print(student.college)
+f=student()
+m=student()
+f.access()
+m.access()
+print("adno",f.adno)
+print("name",f.name)
+print("college",f.college)
+print("adno",m.adno)
+print("name",m.name)
+print("college",m.college)
+

@@ -1,0 +1,18 @@
+class addition:
+    def input_add(self):
+        self.a=int(input("First_Number"))
+        self.b=int(input("Second_Number"))
+class subraction:
+    def input_sub(self):
+        self.c=int(input("Value 1"))
+        self.d=int(input("Value 2"))
+class result(addition,subraction):
+    def total(self):
+        t=self.a+self.b
+        g=self.c-self.d
+        print("result",t)
+        print("result",g)
+t=result()
+t.input_add()
+t.input_sub()
+t.total()

@@ -1,0 +1,28 @@
+class records:
+    def add(self):
+        print("add")
+    def delete(self):
+        print("delete")
+    def update(self):
+        print("update")
+    def list(self):
+        print("list")
+print("1.Add")
+print("2.Delete")
+print("3.Update")
+print("4.exit")
+i=1
+while(i<=1):
+    status=int(input("Do you wnat to exit pres key 4"))
+    if(status==4):
+        break
+    else:
+        m=records()
+        choice=int(input("Enter your choice"))
+        if(choice==1):
+            m.add()
+        if(choice==2):
+            m.delete()
+        if(choice==3):
+            m.update()
+    

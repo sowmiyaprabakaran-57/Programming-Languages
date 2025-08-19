@@ -1,0 +1,45 @@
+import numpy as np 
+import pandas as pd
+import seaborn as sns
+sns.set(context="notebook",palette = "Spectral", style = 'darkgrid',font_scale=1.5,color_codes=True)
+import warnings
+warnings.filterwarnings('ignore')
+import os
+import matplotlib.pyplot as plt
+ad_data = pd.read_csv('D:/Machine Learning/ad_data.csv')
+ad_data = ad_data[['Product Name','Sales','Quantity','Discount','Profit']]
+
+
+x=ad_data[['Quantity','Discount','Profit']]
+y=ad_data['Sales']
+print(ad_data.columns)
+#Index(['Product Name','Sales','Quantity','Discount,'Profit'], dtype='object')
+
+from sklearn.preprocessing import StandardScaler
+sc = StandardScaler()
+x1 = sc.fit_transform(x)
+print(x1)
+from sklearn.metrics import mean_absolute_error
+from sklearn.metrics import mean_squared_error
+from sklearn.metrics import r2_score
+from sklearn import linear_model
+regr = linear_model.LinearRegression()
+regr.fit(x,y)
+y_pred = regr.predict(x)
+print(y_pred)
+print(regr.coef_)
+#qty disc profit = sales=229.85+104*qty+47.8*disc+302*profit
+print(regr.intercept_)
+print("R squared:{}",format(r2_score(y_true=y,y_pred=y_pred)))
+residuals =y.values-y_pred
+mean_residuals = np.mean(residuals)
+print("Mean Of Residuals {}".format(mean_residuals))
+
+corr1=ad_data[['Sales','Quantity','Discount','Profit']].corr()
+print(corr1)
+plt.figure(figsize=(20,20))
+p= sns.heatmap(corr1,annot = True, cmap ='coolwarm',square=True)
+plt.title('Correlation Map')
+plt.show()
+
+

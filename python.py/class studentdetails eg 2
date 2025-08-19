@@ -1,0 +1,13 @@
+class student:
+    def __init__(self):
+        self.adno=int(input("adno"))
+        self.name=input("name")
+        self.address=input("address")              
+t=[]
+t.append(student())
+t.append(student())
+t.append(student())
+for r in t:
+    print("adno",r.adno)
+    print("name",r.name)
+    print("address",r.address)

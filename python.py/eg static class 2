@@ -1,0 +1,9 @@
+class a:
+    b=10
+    def access(self):
+        print(b)
+t=a()
+n=a()
+print("a.b",a.b)
+print(t.b)
+print(n.b)

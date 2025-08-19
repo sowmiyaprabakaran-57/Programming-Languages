@@ -1,0 +1,47 @@
+class student_master:
+    def input_master(self):
+        self.adno=input("adno")
+        self.name=input("name")
+class be_cs(student_master):
+    def input_record(self):
+        self.python=input("python_marks")
+        self.java=input("java")
+    def output_record(self):
+        print("adno",self.adno)
+        print("name",self.name)
+        print("python",self.python)
+        print("java",self.java)
+class be_ec(student_master):
+    def input_record(self):
+        self.digital=input("digital_marks")
+        self.network=input("network")
+    def output_record(self):
+        print("adno",self.adno)
+        print("name",self.name)
+        print("Digital",self.digital)
+        print("network",self.network)
+class be_mech(student_master):
+    def input_record(self):
+        self.mech1=input("mech1")
+        self.mech2=input("mech2")
+    def output_record(self):
+        print("adno",self.adno)
+        print("name",self.name)
+        print("mech1",self.mech1)
+        print("mech2",self.mech2)
+a=be_cs()
+a.input_master()
+a.input_record()
+
+b=be_ec()
+b.input_master()
+b.input_record()
+
+c=be_mech()
+c.input_master()
+c.input_record()
+
+a.output_record()
+b.output_record()
+c.output_record()
+

@@ -1,0 +1,14 @@
+D:\Programming language\C#\BasicSolution\Basic\bin\Debug\net8.0\Basic.exe
+D:\Programming language\C#\BasicSolution\Basic\bin\Debug\net8.0\Basic.deps.json
+D:\Programming language\C#\BasicSolution\Basic\bin\Debug\net8.0\Basic.runtimeconfig.json
+D:\Programming language\C#\BasicSolution\Basic\bin\Debug\net8.0\Basic.dll
+D:\Programming language\C#\BasicSolution\Basic\bin\Debug\net8.0\Basic.pdb
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.AssemblyInfoInputs.cache
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.AssemblyInfo.cs
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.csproj.CoreCompileInputs.cache
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.dll
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\refint\Basic.dll
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.pdb
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\Basic.genruntimeconfig.cache
+D:\Programming language\C#\BasicSolution\Basic\obj\Debug\net8.0\ref\Basic.dll

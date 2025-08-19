@@ -1,0 +1,20 @@
+import mysql.connector
+
+# Establish connection to the MySQL database
+connection = mysql.connector.connect(
+    host="localhost",    # XAMPP MySQL host
+    user="root",# Default XAMPP MySQL user
+    port="3309",
+    password="",         # Leave blank if no password is set
+    database="emp"       # Your database name
+)
+
+# Create a cursor object to interact with the database
+cursor = connection.cursor()
+name=int(input("name"))
+address=input("address")
+sql="update emp_master set adress=%s"
+where name=%s:
+    values=(name,address)
+cursor.execute(sql,values)
+connection.commit()

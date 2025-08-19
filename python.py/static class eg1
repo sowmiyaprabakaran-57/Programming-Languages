@@ -1,0 +1,11 @@
+class student:
+    a="ksrct"
+    def access(self):
+        self.a="welcome"
+print(student.a)
+f=student()
+m=student()
+f.access()
+m.access()
+print(f.a)
+print(m.a)

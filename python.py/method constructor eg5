@@ -1,0 +1,9 @@
+class maths:
+    def __init__(self,x,y,z):
+        self.z=5
+        self.y=5
+        self.z=5
+        self.n=x+y+z
+        
+m=maths(5,5,5)
+print("Total",m.n)

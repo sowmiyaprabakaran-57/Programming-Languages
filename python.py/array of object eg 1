@@ -1,0 +1,22 @@
+class student:
+    college_name="KSRCT"
+    district="Namakkal"
+    pincode="637 215"
+    def __init__(self):
+        self.adno=input("adno")
+        self.name=input("name")
+list=[]
+i=1
+while(i<=1):
+    status=int(input("Do you want to exit press key 3"))
+    if(status==3):
+        break
+    else:
+        list.append(student())
+for k in list:
+    print("Adno",k.adno)
+    print("Name",k.name)
+    print("College Name",k.college_name)
+    print("District",k.district)
+    print("Pincode",k.pincode)
+

@@ -1,0 +1,7 @@
+class a:
+    def display(self,m):
+        print(m)
+    def access(self):
+        self.one(10)
+t=a()
+t.access()

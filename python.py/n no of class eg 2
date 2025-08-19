@@ -1,0 +1,11 @@
+class a:
+    def one(self):
+        print("One")
+    def two(self):
+        print("Two")
+    def three(self):
+        print("Three")
+r=a()
+r.one()
+r.two()
+r.three()

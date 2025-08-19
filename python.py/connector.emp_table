@@ -1,0 +1,26 @@
+import mysql.connector
+connection = mysql.connector.connect(
+    host='localhost',
+    user='root',  
+    password='657',
+    database='emp' 
+)
+if connection.is_connected():
+    print('Successfully connected to the database')
+    cursor = connection.cursor()
+    cursor.execute("SELECT DATABASE();")
+    db = cursor.fetchone()
+    print("You're connected to database:", db)
+    sql = """INSERT INTO emp_master (name, address,contact,salary)
+    VALUES (%s, %s, %s, %s) """
+    val = ("John Doe", "Chennai",1234567890,50000)   
+    try:
+        cursor.execute(sql, val)
+        connection.commit()
+        print(cursor.rowcount, "record inserted successfully into emp_master table")
+    except mysql.connector.Error as err:
+        print("Error:", err)
+    finally:
+        cursor.close()
+        connection.close()
+        print("MySQL connection is closed")

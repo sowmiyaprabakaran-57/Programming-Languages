@@ -1,0 +1,6 @@
+class a:
+    class b:
+        def access(self):
+            print("welcome")
+m=a.b()
+m.access()

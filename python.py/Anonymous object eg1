@@ -1,0 +1,55 @@
+Python 3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+>>> 
+===================== RESTART: D:/python.py/static class eg ====================
+ksrct
+>>> 
+== RESTART: D:/python.py/static class eg =
+ksrct
+ksrct
+ksrct
+>>> 
+= RESTART: D:/python.py/static class eg1 =
+ksrct
+welcome
+welcome
+>>> 
+= RESTART: D:/python.py/static class eg2 =
+Traceback (most recent call last):
+  File "D:/python.py/static class eg2", line 6, in <module>
+    print(student.a)
+AttributeError: type object 'student' has no attribute 'a'
+>>> 
+= RESTART: D:/python.py/static class eg2 =
+ksrct
+adno12
+namesowmiya
+adno13
+namekamesh
+adno 12
+name sowmiya
+college ksrct
+adno 13
+name kamesh
+college ksrct
+>>> 
+= RESTART: D:/python.py/static class eg3 =
+10
+>>> 
+= RESTART: D:/python.py/static class eg3.txt
+10
+>>> 
+= RESTART: D:/python.py/static class eg3.txt
+10
+>>> 
+= RESTART: D:/python.py/anaonymous object eg2
+10
+>>> 
+= RESTART: D:/python.py/anaonymous object eg3
+adno123
+namesowmiya
+adno124
+namekamesh
+adno125
+namethaara
+>>> 

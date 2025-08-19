@@ -1,0 +1,7 @@
+class employee:
+    def access(self):
+        self.y=10
+
+r=employee()
+r.access()
+print(r.y)

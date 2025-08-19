@@ -1,0 +1,8 @@
+class a:
+    def __init__(self,a):
+        self.x=5
+
+t=a(5)
+k=a(5)
+g=a(5)
+print("Result:",t.x+k.x+g.x)

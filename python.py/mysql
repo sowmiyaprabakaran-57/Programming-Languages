@@ -1,0 +1,14 @@
+import mysql.connector
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="",
+    database="ksr"
+    )
+mycursor=mydb.curssor()
+adno=input("enter the value")
+name=input("enter the name")
+sql = "update student set name=%s where adno=%s"
+val =(name,adno)
+mycursor.execute(sql,val)
+mydb.commit()

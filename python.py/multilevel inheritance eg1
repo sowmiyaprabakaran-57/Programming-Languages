@@ -1,0 +1,14 @@
+class a:
+    def first(self):
+        print("base_class")
+class b(a):
+    def second(self):
+        print("derived_class")
+class c(b):
+    def third(self):
+        print("d_derived_class")
+t=c()
+t.first()
+t.second()
+t.third()
+

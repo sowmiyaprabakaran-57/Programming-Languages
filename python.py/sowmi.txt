@@ -1,0 +1,29 @@
+empno 123
+empname Sowmiya
+address SK Street
+city Chennai
+phone_no 1234567890empno: 124
+empname: Kamesh
+address: KS Street
+city: Chennai
+phoneno: 0987654321
+empno: 123
+empname: Kamesh
+address: KS Street
+city: Chennai
+phoneno: 0987654321
+empno: 124
+empname: Kamu
+address: KSS Street
+city: Chennai
+phoneno: 12345
+empno:1234
+empname:thaara
+address:sk nagar
+city:chennai
+phoneno:09876
+empno: 1235
+empname:akshath
+address: kss nagar
+city:chennai
+phoneno:76543

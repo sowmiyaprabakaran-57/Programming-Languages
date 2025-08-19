@@ -1,0 +1,10 @@
+import statsmodels.formula.api as smf
+import pandas as pd
+auto = pd.read_csv(r"D:\Machine Learning\salesdepartment.csv")
+model1 = smf.ols(formula="mpg~cylinders",data=auto)
+model2 = smf.ols(formula="mpg ~ weight + acceleration + displacement + cylinders",data=auto)
+res1 = model1.fit()
+res2 = model2.fit()
+print(res1.summary())
+print(res2.summary())
+

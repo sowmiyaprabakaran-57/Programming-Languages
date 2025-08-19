@@ -1,0 +1,10 @@
+class student:
+    def input_master(self):
+        self.adno=int(input("adno"))
+        self.name=input("name")
+        self.address=input("address")              
+s= student()
+s.input_master()
+print("adno",s.adno)
+print("name",s.name)
+print("address",s.address)

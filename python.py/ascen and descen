@@ -1,0 +1,24 @@
+def sort_num(num_str):
+    # Convert the string to a list of integers
+    n = [int(digit) for digit in num_str if digit.isdigit()]
+    
+    # Sort the list in ascending order
+    n.sort()
+    ascending = ''.join(map(str, n))
+    
+    # Sort the list in descending order
+    n.sort(reverse=True)
+    descending = ''.join(map(str, n))
+    
+    return ascending, descending
+
+# Sample input
+sample_input = "86927"
+
+# Call the function
+ascending, descending = sort_num(sample_input)
+
+# Print the results
+print("Sample Input:", sample_input)
+print("Ascending Order:", ascending)
+print("Descending Order:", descending)

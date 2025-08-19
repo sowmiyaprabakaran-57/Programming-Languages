@@ -1,0 +1,13 @@
+class addition:
+    def __init__(self):
+        self.c=10
+    def input(self):
+        self.a=int(input("First_Number"))
+        self.b=int(input("Second_Number"))
+class two(addition):
+    def total(self):
+        t=self.a+self.b+self.c
+        print("result",t)
+t=two()
+t.input()
+t.total()

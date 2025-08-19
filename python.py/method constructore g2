@@ -1,0 +1,8 @@
+class maths:
+    def __init__(self):
+        self.x=int(input("value of x"))
+        self.y=int(input("value of y"))
+        self.z=self.x+self.y
+
+m=maths()
+print("Total",m.z)

@@ -1,0 +1,13 @@
+<html>
+    <body>
+        <script>
+            let animal = { eats: true };  
+            let rabbit = { jumps: true };          
+            rabbit.__proto__ = animal;  
+            alert(Object.keys(rabbit)); 
+            for (let prop in rabbit) {
+                alert(prop);
+            }
+        </script>
+    </body>
+</html>

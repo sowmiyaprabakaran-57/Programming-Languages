@@ -1,0 +1,11 @@
+class maths:
+    def add(self,a,b,c):
+        self.z= a+b+c
+        return self.z
+
+m=maths()
+x=int(input("value of x"))
+y=int(input("value of y"))
+z=int(input("value of z"))
+m.add(x,y,z)
+print("Total",m.z)
